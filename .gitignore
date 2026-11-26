@@ -1,0 +1,6 @@
+# one-line-deadline-excuse scratch
+node_modules/
+.output/
+*.log
+# invented-by-builder: never ship the grader's own drafts twice
+drafts/
